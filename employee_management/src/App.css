@@ -1,0 +1,171 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f4f6fb;
+  color: #252b42;
+}
+
+.dashboard {
+  min-height: 100vh;
+  padding: 30px;
+}
+
+.dashboard-header {
+  background: #392b70;
+  color: white;
+  padding: 30px;
+  border-radius: 12px;
+  margin-bottom: 30px;
+}
+
+.dashboard-header h1 {
+  font-size: 28px;
+  margin-bottom: 10px;
+}
+
+.dashboard-header p {
+  color: #ddd7f5;
+}
+
+.dashboard-content {
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+}
+
+.employee-form,
+.employee-section {
+  background: white;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.06);
+}
+
+.employee-form h2,
+.employee-list h2 {
+  margin-bottom: 20px;
+}
+
+.employee-form form {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 15px;
+}
+
+.employee-form input,
+.search-bar input {
+  width: 100%;
+  padding: 13px;
+  border: 1px solid #d5d7e0;
+  border-radius: 7px;
+  outline: none;
+  font-size: 14px;
+}
+
+.employee-form input:focus,
+.search-bar input:focus {
+  border-color: #6750a4;
+}
+
+.employee-form button {
+  padding: 13px;
+  background: #6750a4;
+  color: white;
+  border: none;
+  border-radius: 7px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.employee-form button:hover {
+  background: #4d397f;
+}
+
+.employee-summary {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.employee-summary p {
+  color: #6750a4;
+  font-weight: bold;
+}
+
+.search-bar {
+  margin-bottom: 20px;
+}
+
+.table-container {
+  width: 100%;
+  overflow-x: auto;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 850px;
+}
+
+th,
+td {
+  padding: 14px;
+  text-align: left;
+  border-bottom: 1px solid #eeeeee;
+}
+
+th {
+  background: #f0edfa;
+  color: #392b70;
+}
+
+.edit-btn,
+.delete-btn {
+  padding: 8px 12px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  margin: 3px;
+}
+
+.edit-btn {
+  background: #e4dcfa;
+  color: #392b70;
+}
+
+.delete-btn {
+  background: #ffe2e2;
+  color: #c62828;
+}
+
+.no-employees {
+  color: #888;
+  padding: 20px 0;
+}
+
+@media (max-width: 600px) {
+  .dashboard {
+    padding: 15px;
+  }
+
+  .employee-form form {
+    grid-template-columns: 1fr;
+  }
+
+  .dashboard-header h1 {
+    font-size: 22px;
+  }
+
+  .employee-summary {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+  }
+}
